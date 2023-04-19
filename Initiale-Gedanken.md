@@ -102,6 +102,10 @@ Der Spieler wählt dann 1, 2 oder 3 aus und drückt ENTER, danach geht es weiter
 
   Hier brauchen wir ein bisschen mehr Logik um den Kampf abzubilden, dass ist aber gut als seperater Task zu machen, wenn wir die Charaktergenerierung abgeschlossen haben
 
+- Abschnittsservice
+
+  Wir brauchen einen Service der uns die Abschnitte aus dem Buch zur Verfügung stellt und die jeweiligen Aktionen und Modifikationen anbietet. Mehr Infos habe ich bei der Metadatenanalyse zusammengeschrieben.
+
 
 
 
