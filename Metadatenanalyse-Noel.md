@@ -1,0 +1,33 @@
+# Caption 1
+
+| Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance |
+|-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: |
+| 26  | TAKE_ITEM              | -   | -   | -  | BACKPACK   - |    - |  - |
+| 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |
+| 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |
+| 26  | CHANGE_SECTION         | -   | 415 | -  |            - |    - |  - |
+| 35  | FIGHT                  | x   | 535 | -  |            - |    - |  - |
+| 77  | CHANGE_SECTION         | -   | 414 | -  |            - |    - |  - |
+| 77  | CHANGE_SECTION         | -   | 145 | -  |            - |    - |  - |
+| 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |
+| 145 | CHANGE_SECTION         | -   | 356 | -  |              |    - |  - |
+| 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |
+| 316 | CHANGE_SECTION_IF_ITEM | -   | 271 | -  | VORDAKJUWEL  |    - |  - |
+| 316 | CHANGE_SECTION         | -   | 200 | -  |            - |    - |  - |
+| 364 | CHANGE_SECTION         | -   | 533 | -  |              |    - |  - |
+| 384 | CHANGE_SECTION         | -   | 316 | -  |              |    - |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | BACKPACK     |   -2 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | HELMET       |   -2 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | DAGGER       |   -2 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | BATTLE_STAFF |   -2 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | SWORD        |   -3 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | AXE          |   -3 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | CHAIN_MAIL   |   -4 |  - |
+| 414 | TAKE_ITEM              | -   | -   | -  | BROAD_SWORD  |   -4 |  - |
+| 414 | CHANGE_SECTION         | -   | 145 | -  | -            |   -4 |  - |
+| 533 | CHANGE_SECTION_IF_ITEM | -   | 384 | -  | GUILDPASS    |    - |  - |
+| 533 | CHANGE_SECTION         | -   | 451 | -  |              |    - |  - |
+
+
+
+
