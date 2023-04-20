@@ -42,7 +42,8 @@ title: Character Data Model
       }
       class SpecialItem {
         <<Enumeration>>
-        + TBD
+        + HELMET
+        + CHAIN_MAIL
       }
       class Character {
         - skills : List&lt;KaiSkill&gt;
