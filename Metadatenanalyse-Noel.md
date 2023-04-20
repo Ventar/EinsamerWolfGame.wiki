@@ -2,6 +2,7 @@
 
 | Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance |
 |-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: |
+| 1  | CHANGE_SECTION             | -   | 392   | -  |   - |    - |  - |
 | 26  | TAKE_ITEM              | -   | -   | -  | BACKPACK   - |    - |  - |
 | 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |
 | 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |
