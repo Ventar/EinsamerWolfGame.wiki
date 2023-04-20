@@ -1,7 +1,7 @@
 # Caption 1
 
 | Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance | ability |
-|-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: |
+|-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: |  -: |
 | 1  | CHANGE_SECTION             | -   | 392   | -  |   - |    - |  - |  - |
 | 1  | CHANGE_SECTION             | -   | 497   | -  |   - |    - |  - |  - |
 | 2  | CHANGE_SECTION             | -   | 434   | -  |   - |    - |  - |  - |
