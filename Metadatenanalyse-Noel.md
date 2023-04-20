@@ -13,6 +13,9 @@
 | 6  | CHANGE_SECTION_IF_ABILITY  | -   | 326  | -  |   - |    - |  - |  SIXTH-SENSE|
 | 6  | CHANGE_SECTION          | -   | 107   | -  |   - |    - |  - |  -|
 | 6  | CHANGE_SECTION          | -   | 253   | -  |   - |    - |  - |  -|
+| 7  | CHANGE_SECTION          | -   | 155   | -  |   - |    - |  - |  -|
+| 8  | CHANGE_SECTION          | -   | 267   | -  |   - |    - |  - |  -|
+| 8  | CHANGE_SECTION          | -   | 295   | -  |   - |    - |  - |  -|
 | 26  | TAKE_ITEM              | -   | -   | -  | BACKPACK   - |    - |  - |  - |
 | 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |  - |
 | 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |  - |
