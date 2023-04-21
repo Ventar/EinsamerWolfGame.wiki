@@ -208,6 +208,81 @@
 | 79  | BATTLE     | x   |  | -  |  |     |  | | -||- |
 | 79  | CHANGE_SECTION       |  -   | 202 |  -  | - | - | - | - | -|- |- |
 | 80  | CHANGE_SECTION       |  -   | 332 |  -  | - | - | - | - | -|- |- |
+| 81  | CHANGE_SECTION       |  -   | 236 |  -  | - | - | - | - | -|- |- |
+| 81  | CHANGE_SECTION       |  -   | 152 |  -  | - | - | - | - | -|- |- |
+| 81  | CHANGE_SECTION       |  -   | 472 |  -  | - | - | - | - | -|- |- |
+| 82  | CHANGE_SECTION       |  -   | 378 |  -  | - | - | - | - | -|- |- |
+| 82  | CHANGE_SECTION       |  -   | 228 |  -  | - | - | - | - | -|- |- |
+| 83  | CHANGE_SECTION       |  -   | 172 |  -  | - | - | - | - | -|- |- |
+| 83  | CHANGE_SECTION       |  -   | 315 |  -  | - | - | - | - | -|- |- |
+| 83  | CHANGE_SECTION       |  -   | 148 |  -  | - | - | - | - | -|- |- |
+| 84  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 85  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 86 | MODIFY_ATTRIBUTE       | x   |   - | 1 or ENDURANCE |    -          |    - | -3  | !HUNT |- ||- |
+| 86  | CHANGE_SECTION       |  -   | 469 |  -  | - | - | - | - | -|- |- |
+| 87  | CHANGE_SECTION       |  -   | 406 |  -  | - | - | - | - | -|- |- |
+| 88 | TAKE_ITEM              | -   | -   | -  | GOLD     |  28  |  - |  - |- ||- |
+| 88 | TAKE_ITEM              | -   | -   | 3  | FOOD    |    |  - |  - |- ||- |
+| 88 | TAKE_ITEM              | -   | -   | -  | DURENIC_SWORD     |    |  - |  - |- |+1|- |
+| 88  | CHANGE_SECTION       |  -   | 440 |  -  | - | - | - | - | -|- |- |
+| 89  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 89  | CHANGE_SECTION       |  -   | 408 |  -  | - | - | - | - | -|- |- |
+| 90  | CHANGE_SECTION       |  -   | 275 |  -  | - | - | - | - | -|- |- |
+| 90  | CHANGE_SECTION       |  -   | 20 |  -  | - | - | - | - | -|- |- |
+| 91  | CHANGE_SECTION       |  -   | 305 |  -  | - | - | - | - | -|- |- |
+| 92  | CHANGE_SECTION       |  -   | 146 |  -  | - | - | - | - | -|- |- |
+| 93  | CHANGE_SECTION       |  -   | 406 |  -  | - | - | - | - | -|- |- |
+| 93  | CHANGE_SECTION       |  -   | 45 |  -  | - | - | - | - | -|- |- |
+| 94  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
+| 94  | CHANGE_SECTION       |  -   | 550 |  -  | - | - | - | - | -|- |- |
+| 95  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 96  | CHANGE_SECTION       |  -   | 380 |  -  | - | - | - | - | -|- |- |
+| 97  | CHANGE_SECTION       |  -   | 181 |  -  | - | - | - | - | -|- |- |
+| 97  | CHANGE_SECTION       |  -   | 19 |  -  | - | - | - | - | -|- |- |
+| 98  | CHANGE_SECTION       |  -   | 413 |  -  | - | - | - | - | -|- |- |
+| 99  | CHANGE_SECTION_IF_ABILITY          | -   | 10 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
+| 99  | CHANGE_SECTION       |  -   | 39 |  -  | - | - | - | - | -|- |- |
+| 99  | CHANGE_SECTION       |  -   | 221 |  -  | - | - | - | - | -|- |- |
+| 100  | CHANGE_SECTION_IF_WEAPON       |  -   | 476 |  -  | BATTLESTAFF OR DAGGER | - | - | - | -|- |- |
+| 100 | CHANGE_SECTION       |  -   | 325 |  -  | - | - | - | - | -|- |- |
+| 101 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 101  | CHANGE_SECTION_IF_ABILITY          | -   | 92 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
+| 101 | CHANGE_SECTION       |  -   | 365 |  -  | - | - | - | - | -|- |- |
+| 101 | CHANGE_SECTION       |  -   | 146 |  -  | - | - | - | - | -|- |- |
+| 102  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 102 | CHANGE_SECTION       |  -   | 402 |  -  | - | - | - | - | -|- |- |
+| 103 | CHANGE_SECTION       |  -   | 367 |  -  | - | - | - | - | -|- |- |
+| 104 | CHANGE_SECTION       |  -   | 381 |  -  | - | - | - | - | -|- |- |
+| 105 | CHANGE_SECTION       |  -   | 194 |  -  | - | - | - | - | -|- |- |
+| 105 | CHANGE_SECTION       |  -   | 428 |  -  | - | - | - | - | -|- |- |
+| 106 | CHANGE_SECTION       |  -   | 100 |  -  | - | - | - | - | -|- |- |
+| 106 | CHANGE_SECTION       |  -   | 445 |  -  | - | - | - | - | -|- |- |
+| 107 | CHANGE_SECTION       |  -   | 395 |  -  | - | - | - | - | -|- |- |
+| 107 | CHANGE_SECTION       |  -   | 233 |  -  | - | - | - | - | -|- |- |
+| 108 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -2 | - |- |-|- |
+| 108 | TAKE_ITEM              | -   | -   | -  | STONE     |  WORTH 28  |  - |  - |- ||- |
+| 108 | CHANGE_SECTION       |  -   | 165 |  -  | - | - | - | - | -|- |- |
+| 109 | CHANGE_SECTION       |  -   | 24 |  -  | - | - | - | - | -|- |- |
+| 110 | CHANGE_SECTION       |  -   | 185 |  -  | - | - | - | - | -|- |- |
+| 110 | CHANGE_SECTION       |  -   | 14 |  -  | - | -1 | - | - | -|- |- |
+| 110 | CHANGE_SECTION       |  -   | 329 |  -  | - | - | - | - | -|- |- |
+| 111 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  1 | - |- |-|- |
+| 111 | CHANGE_SECTION       |  -   | 301 |  -  | - | - | - | - | -|- |- |
+| 112 | CHANGE_SECTION       |  -   | 536 |  -  | - | - | - | - | -|- |- |
+| 112 | CHANGE_SECTION       |  -   | 420 |  -  | - | - | - | - | -|- |- |
+| 113 | CHANGE_SECTION       |  -   | 288 |  -  | - | - | - | - | -|- |- |
+| 114 | CHANGE_SECTION       |  -   | 267 |  -  | - | - | - | - | -|- |- |
+| 114 | CHANGE_SECTION       |  -   | 295 |  -  | - | - | - | - | -|- |- |
+| 115  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine  Zufallszahl. Wenn du  die  Kai-Disziplin Jagdbeherrschst, kannst du 1 Punkt zur ermittelten Zahl addieren.|
+| 115  | CHANGE_SECTION_IF_RANDOM     |  -  | 232 | -  | - |  -  | - |- | <=3| |- |
+| 115  | CHANGE_SECTION_IF_RANDOM     |  -  | 424 | -  | - |   -  | - |- | >=4||- |
+| 116 | TAKE_ITEM              | -   | -   | 1 | SALMON    |    |  - |  - |- |- |- |
+| 116 | CHANGE_SECTION       |  -   | 86 |  -  | - | - | - | - | -|- |- |
+| 117 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 117  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 117 | CHANGE_SECTION       |  -   | 535 |  -  | - | - | - | - | -|- |- |
+
+
 | 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |  - |- |- |- |
 | 145 | CHANGE_SECTION         | -   | 356 | -  |              |    - |  - |  - |- |- |- |
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
