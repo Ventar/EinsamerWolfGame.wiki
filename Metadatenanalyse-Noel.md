@@ -208,8 +208,6 @@
 | 79  | BATTLE     | x   |  | -  |  |     |  | | -||- |
 | 79  | CHANGE_SECTION       |  -   | 202 |  -  | - | - | - | - | -|- |- |
 | 80  | CHANGE_SECTION       |  -   | 332 |  -  | - | - | - | - | -|- |- |
-
-
 | 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |  - |- |- |- |
 | 145 | CHANGE_SECTION         | -   | 356 | -  |              |    - |  - |  - |- |- |- |
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
