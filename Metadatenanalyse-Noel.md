@@ -386,6 +386,55 @@
 | 163 | CHANGE_SECTION         | -   | 512| -  |              |     |  - |  - |- |- |- |
 | 164  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
 | 164 | CHANGE_SECTION         | -   | 196| -  |              |     |  - |  - |- |- |- |
+| 165 | CHANGE_SECTION         | -   | 335| -  |              |     |  - |  - |- |- |- |
+| 166 | CHANGE_SECTION         | -   | 447| -  |              |     |  - |  - |- |- |- |
+| 167 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -2 | - |- |-|- |
+| 167 | CHANGE_SECTION         | -   | 338| -  |              |     |  - |  - |- |- |- |
+| 167 | CHANGE_SECTION         | -   | 53| -  |              |     |  - |  - |- |- |- |
+| 168 | CHANGE_SECTION         | -   | 120| -  |              |     |  - |  - |- |- |- |
+| 168 | CHANGE_SECTION         | -   | 247| -  |              |     |  - |  - |- |- |- |
+| 168 | CHANGE_SECTION         | -   | 76| -  |              |     |  - |  - |- |- |- |
+| 169 | CHANGE_SECTION         | -   | 534| -  |              |     |  - |  - |- |- |- |
+| 169 | CHANGE_SECTION         | -   | 475| -  |              |     |  - |  - |- |- |- |
+| 169 | CHANGE_SECTION         | -   | 431| -  |              |     |  - |  - |- |- |- |
+| 170 | CHANGE_SECTION         | -   | 306| -  |              |     |  - |  - |- |- |- |
+| 171 | CHANGE_SECTION_AND_TAKE_ITEM         | -   | 465| -  |   VORDAKJUWEL           |     |  - |  - |- |- |- |
+| 171 | CHANGE_SECTION         | -   | 3| -  |              |     |  - |  - |- |- |- |
+| 172 | TAKE_ITEM              | -   | -   | -  | GOLD     |  15  |  - |  - |- ||- |
+| 172 | TAKE_ITEM              | -   | -   | -  | SILVERKEY (SPZ)     |    |  - |  - |- ||- |
+| 172 | CHANGE_SECTION         | -   | 315| -  |              |     |  - |  - |- |- |- |
+| 172 | CHANGE_SECTION         | -   | 148| -  |              |     |  - |  - |- |- |- |
+| 173  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine  Zufallszahl. Wenn du  die  Kai-Disziplin Jagdbeherrschst, darfst du 1 zu dieser Zahl addieren. Verfügst du über dieKai-Disziplin Tarnung, kannst du ebenfalls 1 zu deinem Ergebnisdazuzählen.|
+| 173  | CHANGE_SECTION_IF_RANDOM     |  -  | 479 | -  | - |  -  | - |- | <=2| |- |
+| 173  | CHANGE_SECTION_IF_RANDOM     |  -  | 311 | -  | - |   -  | - |- | >=3||- |
+| 174  | CHANGE_SECTION_IF_ABILITY          | -   | 460 | -  |  |     |  -|  SEARCH_OF_CLUES| -|- |- |
+| 174 | CHANGE_SECTION         | -   | 37| -  |              |     |  - |  - |- |- |- |
+| 174 | CHANGE_SECTION         | -   | 319| -  |              |     |  - |  - |- |- |- |
+| 175 | TAKE_ITEM              | -   | -   | -  | ROPE     |  |  - |  - |- ||- |
+| 175 | TAKE_ITEM              | -   | -   | -  | DAGGER    |  |  - |  - |- ||- |
+| 175 | CHANGE_SECTION         | -   | 74| -  |              |     |  - |  - |- |- |- |
+| 176 | CHANGE_SECTION         | -   | 201| -  |              |     |  - |  - |- |- |- |
+| 177  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 178  | CHANGE_SECTION_IF_ABILITY          | -   | 454 | -  |  |     |  -|  HUNT| -|- |- |
+| 178 | CHANGE_SECTION         | -   | 521| -  |              |     |  - |  - |- |- |- |
+| 179 | CHANGE_SECTION         | -   | 4| -  |              |     |  - |  - |- |- |- |
+| 179 | CHANGE_SECTION         | -   | 203| -  |              |     |  - |  - |- |- |- |
+| 180 | CHANGE_SECTION         | -   | 334| -  |              |     |  - |  - |- |- |- |
+| 180 | CHANGE_SECTION         | -   | 6| -  |              |     |  - |  - |- |- |- |
+| 181 | CHANGE_SECTION         | -   | 39| -  |              |     |  - |  - |- |- |- |
+| 181 | CHANGE_SECTION         | -   | 296| -  |              |     |  - |  - |- |- |- |
+| 182  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 182  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 258 | -  |  |     |  -| | -|- |- |
+
+
+
+
+
+
+
+
+
+
 
 
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
