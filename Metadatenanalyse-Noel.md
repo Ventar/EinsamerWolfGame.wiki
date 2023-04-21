@@ -222,7 +222,7 @@
 | 86  | CHANGE_SECTION       |  -   | 469 |  -  | - | - | - | - | -|- |- |
 | 87  | CHANGE_SECTION       |  -   | 406 |  -  | - | - | - | - | -|- |- |
 | 88 | TAKE_ITEM              | -   | -   | -  | GOLD     |  28  |  - |  - |- ||- |
-| 88 | TAKE_ITEM              | -   | -   | 3  | FOOD    |    |  - |  - |- ||- |
+| 88 | TAKE_ITEM              | -   | -   |   | FOOD    |    |  - |  - |3||- |
 | 88 | TAKE_ITEM              | -   | -   | -  | DURENIC_SWORD     |    |  - |  - |- |+1|- |
 | 88  | CHANGE_SECTION       |  -   | 440 |  -  | - | - | - | - | -|- |- |
 | 89  | BATTLE     | x   |  | -  |  |     |  | | -||- |
@@ -281,6 +281,15 @@
 | 117 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
 | 117  | BATTLE     | x   |  | -  |  |     |  | | -||- |
 | 117 | CHANGE_SECTION       |  -   | 535 |  -  | - | - | - | - | -|- |- |
+| 118  | CHANGE_SECTION_IF_ABILITY          | -   | 63 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
+| 118 | CHANGE_SECTION       |  -   | 303 |  -  | - | - | - | - | -|- |- |
+| 118 | CHANGE_SECTION       |  -   | 263 |  -  | - | - | - | - | -|- |- |
+| 118 | CHANGE_SECTION       |  -   | 348 |  -  | - | - | - | - | -|- |- |
+| 119 | TAKE_ITEM              | -   | -   |   | FOOD    |    |  - |  - |1||- |
+| 119 | TAKE_ITEM              | -   | -   |  | POTION    |    |  4 |  - |2 |- |- |
+| 119 | CHANGE_SECTION       |  -   | 242 |  -  | - | - | - | - | -|- |- |
+| 120 | CHANGE_SECTION       |  -   | 275 |  -  | - | - | - | - | -|- |- |
+
 
 
 | 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |  - |- |- |- |
