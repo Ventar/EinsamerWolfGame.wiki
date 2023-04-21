@@ -346,11 +346,26 @@
 | 143 | CHANGE_SECTION       |  -   | 432  |  -  | - | - | - | - | -|- |- |
 | 144 | CHANGE_SECTION       |  -   | 16  |  -  | - | - | - | - | -|- |- |
 | 144 | CHANGE_SECTION       |  -   | 438  |  -  | - | - | - | - | -|- |- |
-
-
-
 | 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |  - |- |- |- |
 | 145 | CHANGE_SECTION         | -   | 356 | -  |              |    - |  - |  - |- |- |- |
+| 146 | CHANGE_SECTION         | -   | 36 | -  |              |    - |  - |  - |- |- |- |
+| 146 | CHANGE_SECTION         | -   | 141 | -  |              |    - |  - |  - |- |- |- |
+| 146 | CHANGE_SECTION         | -   | 458 | -  |              |    - |  - |  - |- |- |- |
+| 147  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 147 | CHANGE_SECTION         | -   | 520| -  |              |    - |  - |  - |- |- |- |
+| 148 | CHANGE_SECTION         | -   | 399| -  |              |    - |  - |  - |- |- |- |
+| 148 | CHANGE_SECTION         | -   | 519| -  |              |    - |  - |  - |- |- |- |
+| 149 | CHANGE_SECTION         | -   | 31| -  |              |    - |  - |  - |- |- |- |
+| 150 | CHANGE_SECTION         | -   | 422| -  |              |    - |  - |  - |- |- |- |
+| 150 | CHANGE_SECTION         | -   | 330| -  |              |    - |  - |  - |- |- |- |
+| 151  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 152| TAKE_ITEM              | -   | -   | -  | MAGBIFYING_GLASS|    |  - |  - |- ||- |
+| 152| TAKE_ITEM              | -   | -   | -  | MESSING_SESSIOR|    |  - |  - |- ||- |
+| 152 | TAKE_ITEM              | -   | -   | -  | GOLD     |  3  |  - |  - |- ||- |
+| 152 | CHANGE_SECTION         | -   | 236| -  |              |    - |  - |  - |- |- |- |
+| 152 | CHANGE_SECTION         | -   | 472| -  |              |    - |  - |  - |- |- |- |
+
+
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
 | 316 | CHANGE_SECTION_IF_ITEM | -   | 271 | -  | VORDAKJUWEL  |    - |  - |  - |- |- |- |
 | 316 | CHANGE_SECTION         | -   | 200 | -  |            - |    - |  - |  - |- |- |- |
