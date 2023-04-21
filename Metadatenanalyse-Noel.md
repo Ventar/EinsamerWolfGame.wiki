@@ -331,6 +331,21 @@
 | 136 | CHANGE_SECTION       |  -   | 373 |  -  | - | - | - | - | -|- |- |
 | 137 | CHANGE_SECTION       |  -   | 517 |  -  | - | - | - | - | -|- |- |
 | 137 | CHANGE_SECTION       |  -   | 190 |  -  | - | - | - | - | -|- |- |
+| 138  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine Zufallszahl. Wenn du die Kai-Disziplin Waffenkundeeiner beliebigen Waffe beherrschst, zähle 1 zur ermittelten Zahl dazu.|
+| 138  | CHANGE_SECTION_IF_RANDOM     |  -  | 313 | -  | - |  -  | - |- | <=2| |- |
+| 138  | CHANGE_SECTION_IF_RANDOM     |  -  | 549 | -  | - |   -  | - |- | 3-6||- |
+| 138  | CHANGE_SECTION_IF_RANDOM     |  -  | 106 | -  | - |   -  | - |- | 7+||- |
+| 139  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 140 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |   | - |- |-3 (for this fight)|- |
+| 140  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY & ANIMAL_KNOWLEDGE| -||- |
+| 140 | CHANGE_SECTION       |  -   | 493  |  -  | - | - | - | - | -|- |- |
+| 141 | CHANGE_SECTION       |  -   | 187  |  -  | - | - | - | - | -|- |- |
+| 141 | CHANGE_SECTION       |  -   | 229  |  -  | - | - | - | - | -|- |- |
+| 141 | CHANGE_SECTION       |  -   | 390  |  -  | - | - | - | - | -|- |- |
+| 142 | CHANGE_SECTION       |  -   | 547  |  -  | - | - | - | - | -|- |- |
+| 143 | CHANGE_SECTION       |  -   | 432  |  -  | - | - | - | - | -|- |- |
+| 144 | CHANGE_SECTION       |  -   | 16  |  -  | - | - | - | - | -|- |- |
+| 144 | CHANGE_SECTION       |  -   | 438  |  -  | - | - | - | - | -|- |- |
 
 
 
