@@ -289,6 +289,40 @@
 | 119 | TAKE_ITEM              | -   | -   |  | POTION    |    |  4 |  - |2 |- |- |
 | 119 | CHANGE_SECTION       |  -   | 242 |  -  | - | - | - | - | -|- |- |
 | 120 | CHANGE_SECTION       |  -   | 275 |  -  | - | - | - | - | -|- |- |
+| 121 | CHANGE_SECTION       |  -   | 343 |  -  | - | - | - | - | -|- |- |
+| 121 | CHANGE_SECTION       |  -   | 174 |  -  | - | - | - | - | -|- |- |
+| 122 | CHANGE_SECTION       |  -   | 8 |  -  | - | - | - | - | -|- |- |
+| 122 | CHANGE_SECTION       |  -   | 49 |  -  | - | - | - | - | -|- |- |
+| 122 | CHANGE_SECTION       |  -   | 241 |  -  | - | - | - | - | -|- |- |
+| 122 | CHANGE_SECTION       |  -   | 59 |  -  | - | - | - | - | -|- |- |
+| 123 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 123 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 123 | CHANGE_SECTION       |  -   | 87 |  -  | - | - | - | - | -|- |- |
+| 124  | CHANGE_SECTION_IF_ABILITY          | -   | 323 | -  |  |     |  -|  HEAL| -|- |- |
+| 124 | CHANGE_SECTION       |  -   | 43 |  -  | - | - | - | - | -|- |- |
+| 125 | CHANGE_SECTION       |  -   | 62 |  -  | - | - | - | - | -|- |- |
+| 125 | CHANGE_SECTION       |  -   | 119 |  -  | - | - | - | - | -|- |- |
+| 126  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||In einer Wolke aus Staub und losen Steinen schlitterst du den steilenAbhang hinunter, während der Kraan über dir noch immer seineKreise zieht. Anscheinend wartet er auf die Giak, um sie dir auf dieFährte zu hetzen. Ermittle eine Zufallszahl.|
+| 126  | CHANGE_SECTION_IF_RANDOM     |  -  | 75 | -  | - |  -  | - |- | 0-1| |- |
+| 126  | CHANGE_SECTION_IF_RANDOM     |  -  | 418 | -  | - |   -  | - |- | 2-4||- |
+| 126  | CHANGE_SECTION_IF_RANDOM     |  -  | 486 | -  | - |   -  | - |- | 5-9||- |
+| 127 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  3 | - |- |-|- |
+| 127 | CHANGE_SECTION       |  -   | 23 |  -  | - | - | - | - | -|- |- |
+| 128  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine Zufallszahl.|
+| 128  | CHANGE_SECTION_IF_RANDOM     |  -  | 484 | -  | - |  -  | - |- | 0-5| |- |
+| 128  | CHANGE_SECTION_IF_RANDOM     |  -  | 265 | -  | - |   -  | - |- | 6-9||- |
+| 129  | CHANGE_SECTION_IF_ABILITY          | -   | 292 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
+| 129 | CHANGE_SECTION       |  -   | 213 |  -  | - | - | - | - | -|- |- |
+| 129 | CHANGE_SECTION       |  -   | 9 |  -  | - | - | - | - | -|- |- |
+| 130 | CHANGE_SECTION       |  -   | 16 |  -  | - | - | - | - | -|- |- |
+| 131 | TAKE_ITEM              | -   | -   |  | POTION    |    |  4 |  - | |- |- |
+| 131 | TAKE_ITEM              | -   | -   |  | KAI_CAPE    |    |   |  - | |- |- |
+| 131 | CHANGE_SECTION       |  -   | 393 |  -  | - | - | - | - | -|- |- |
+| 132 | CHANGE_SECTION       |  -   | 503 |  -  | - | - | - | - | -|- |- |
+| 132 | CHANGE_SECTION       |  -   | 309 |  -  | - | - | - | - | -|- |- |
+| 133 | TAKE_ITEM              | -   | -   | -  | DAGGER     |    |  - |  - |- ||- |
+| 133 | TAKE_ITEM              | -   | -   | -  | GOLD     |  4  |  - |  - |- ||- |
+| 133 | CHANGE_SECTION       |  -   | 9 |  -  | - | - | - | - | -|- |- |
 
 
 
