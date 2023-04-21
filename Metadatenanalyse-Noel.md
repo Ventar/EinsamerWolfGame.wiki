@@ -364,6 +364,28 @@
 | 152 | TAKE_ITEM              | -   | -   | -  | GOLD     |  3  |  - |  - |- ||- |
 | 152 | CHANGE_SECTION         | -   | 236| -  |              |    - |  - |  - |- |- |- |
 | 152 | CHANGE_SECTION         | -   | 472| -  |              |    - |  - |  - |- |- |- |
+| 153 | CHANGE_SECTION         | -   | 78| -  |              |    - |  - |  - |- |- |- |
+| 154| TAKE_ITEM              | -   | -   | -  | IRONKEY|    |  - |  - |- ||- |
+| 154 | CHANGE_SECTION         | -   | 50| -  |              |    - |  - |  - |- |- |- |
+| 155 | CHANGE_SECTION         | -   | 81| -  |              |    - |  - |  - |- |- |- |
+| 155 | CHANGE_SECTION         | -   | 472| -  |              |    - |  - |  - |- |- |- |
+| 156 | CHANGE_SECTION         | -   | 291| -  |              |    - |  - |  - |- |- |- |
+| 157  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 157  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 157 | CHANGE_SECTION         | -   | 46| -  |              |    - |  - |  - |- |- |- |
+| 157 | CHANGE_SECTION         | -   | 373| -  |              |    - |  - |  - |- |- |- |
+| 158 | CHANGE_SECTION         | -   | 542| -  |              |    - |  - |  - |- |- |- |
+| 158 | CHANGE_SECTION         | -   | 450| -  |              |    - |  - |  - |- |- |- |
+| 159 | CHANGE_SECTION         | -   | 2| -  |              |    -2 |  - |  - |- |- |- |
+| 159 | CHANGE_SECTION         | -   | 300| -  |              |     |  - |  - |- |- |- |
+| 160 | CHANGE_SECTION         | -   | 360| -  |              |     |  - |  - |- |- |- |
+| 161 | CHANGE_SECTION         | -   | 211| -  |              |     |  - |  - |- |- |- |
+| 161 | CHANGE_SECTION         | -   | 257| -  |              |     |  - |  - |- |- |- |
+| 161 | CHANGE_SECTION         | -   | 118| -  |              |     |  - |  - |- |- |- |
+| 162 | CHANGE_SECTION         | -   | 496| -  |              |     |  - |  - |- |- |- |
+| 163 | CHANGE_SECTION         | -   | 512| -  |              |     |  - |  - |- |- |- |
+| 164  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
+| 164 | CHANGE_SECTION         | -   | 196| -  |              |     |  - |  - |- |- |- |
 
 
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
