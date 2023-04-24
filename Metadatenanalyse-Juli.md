@@ -470,7 +470,7 @@
 | 203 | CHANGE_SECTION         |     | 89  | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 203 | STOLEN_ITEM            |     |     | -  | BACKPACK     |    - |  - |  --: | --:| --: | --: | --: |
 | 203 | CHANGE_SECTION         |     | 324 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 204 | DEATH                  |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 |     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 |     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 223 | ROLL_RANDOM            | -   | -   | -  | -            |    - |  - |  --: | --:| --: | --: |  Ermittle eine Zufallszahl. Wenn du die Kai-Disziplin Jagd beherrschst, darfst du 2 Punkte zur ermittelten Zahl addieren|
