@@ -103,7 +103,7 @@
 | 39  | CHANGE_SECTION         | -   | 181  | -  |            - |    - |  - |  - |- |- |- |
 | 39  | CHANGE_SECTION         | -   | 207  | -  |            - |    - |  - |  - |- |- |- |
 | 40  | CHANGE_SECTION         | -   | 498  | -  |            - |    - |  - |  - |- |- |- |
-| 41  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 41  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 41 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |  !MINDLOCK |- |-2 |- |
 | 41  | CHANGE_SECTION       | -   | 410 | -  |  |     |  -| | -|- |- |
 | 42  | CHANGE_SECTION       | -   | 285 | -  |  |     |  -| | -|- |- |
@@ -111,7 +111,7 @@
 | 43  | CHANGE_SECTION       | -   | 400 | -  |  |     |  -| | -|- |- |
 | 44  | CHANGE_SECTION       | -   | 530 | -  |  |     |  -| | -|- |- |
 | 44  | CHANGE_SECTION       | -   | 255 | -  |  |     |  -| | -|- |- |
-| 45  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 45  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 45 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |   |- |2 |- |
 | 45  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 182 | -  |  |     |  -| | <=4|- |- |
 | 45  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 546 | -  |  |     |  -| | >=5|- |- |
@@ -119,7 +119,7 @@
 | 46  | CHANGE_SECTION       | -   | 373 | -  |  |     |  -| | -|- |- |
 | 47 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  3 |   |- | |- |
 | 47  | CHANGE_SECTION       | -   | 179 | -  |  |     |  -| | -|- |- |
-| 48  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 48  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 48 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |  !MINDLOCK |- |-2 |- |
 | 48  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 508 | -  |  |     |  -| | -|- |- |
 | 49  | CHANGE_SECTION       | -   | 307 | -  |  |     |  -| | -|- |- |
@@ -153,7 +153,7 @@
 | 59  | CHANGE_SECTION       |  -   | 357 |  -  | - | - | - | - | -|- |- |
 | 59  | CHANGE_SECTION       |  -   | 221 |  -  | - | - | - | - | -|- |- |
 | 59  | CHANGE_SECTION       |  -   | 207 |  -  | - | - | - | - | -|- |- |
-| 60  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 60  | FIGHT    | x   |  | -  |  |     |  | | -||- |
 | 60  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 286 | -  |  |     |  -| | -|- |- |
 | 60  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 148 | -  |  |     |  -| | 3|- |- |
 | 61  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ohne Vorwarnung endet der alte Pfad unvermittelt an einem steilen,stark bewachsenen Abhang. Der Untergrund ist hier sehr rutschigund lose. Du bist gerade dabei, dir einen Weg am Rande des Hangszu  suchen, als  du  plötzlich  ausrutschst und  kopfüber den  Hanghinabstürzt. Ermittle eine Zufallszahl|
@@ -202,10 +202,10 @@
 | 76  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
 | 77  | CHANGE_SECTION         | -   | 414 | -  |            - |    - |  - |  --: | --:| --: | --: | --: |
 | 77  | CHANGE_SECTION         | -   | 145 | -  |            - |    - |  - |  --: | --:| --: | --: | --: |
-| 78  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 78  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 78 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |   | - |- |+4 (for this fight)|- |
 | 78  | CHANGE_SECTION       |  -   | 504 |  -  | - | - | - | - | -|- |- |
-| 79  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 79  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 79  | CHANGE_SECTION       |  -   | 202 |  -  | - | - | - | - | -|- |- |
 | 80  | CHANGE_SECTION       |  -   | 332 |  -  | - | - | - | - | -|- |- |
 | 81  | CHANGE_SECTION       |  -   | 236 |  -  | - | - | - | - | -|- |- |
@@ -225,7 +225,7 @@
 | 88 | TAKE_ITEM              | -   | -   |   | FOOD    |    |  - |  - |3||- |
 | 88 | TAKE_ITEM              | -   | -   | -  | DURENIC_SWORD     |    |  - |  - |- |+1|- |
 | 88  | CHANGE_SECTION       |  -   | 440 |  -  | - | - | - | - | -|- |- |
-| 89  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 89  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 89  | CHANGE_SECTION       |  -   | 408 |  -  | - | - | - | - | -|- |- |
 | 90  | CHANGE_SECTION       |  -   | 275 |  -  | - | - | - | - | -|- |- |
 | 90  | CHANGE_SECTION       |  -   | 20 |  -  | - | - | - | - | -|- |- |
@@ -233,7 +233,7 @@
 | 92  | CHANGE_SECTION       |  -   | 146 |  -  | - | - | - | - | -|- |- |
 | 93  | CHANGE_SECTION       |  -   | 406 |  -  | - | - | - | - | -|- |- |
 | 93  | CHANGE_SECTION       |  -   | 45 |  -  | - | - | - | - | -|- |- |
-| 94  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
+| 94  | FIGHT     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
 | 94  | CHANGE_SECTION       |  -   | 550 |  -  | - | - | - | - | -|- |- |
 | 95  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
 | 96  | CHANGE_SECTION       |  -   | 380 |  -  | - | - | - | - | -|- |- |
@@ -249,7 +249,7 @@
 | 101  | CHANGE_SECTION_IF_ABILITY          | -   | 92 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
 | 101 | CHANGE_SECTION       |  -   | 365 |  -  | - | - | - | - | -|- |- |
 | 101 | CHANGE_SECTION       |  -   | 146 |  -  | - | - | - | - | -|- |- |
-| 102  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 102  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 102 | CHANGE_SECTION       |  -   | 402 |  -  | - | - | - | - | -|- |- |
 | 103 | CHANGE_SECTION       |  -   | 367 |  -  | - | - | - | - | -|- |- |
 | 104 | CHANGE_SECTION       |  -   | 381 |  -  | - | - | - | - | -|- |- |
@@ -279,7 +279,7 @@
 | 116 | TAKE_ITEM              | -   | -   | 1 | SALMON    |    |  - |  - |- |- |- |
 | 116 | CHANGE_SECTION       |  -   | 86 |  -  | - | - | - | - | -|- |- |
 | 117 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
-| 117  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 117  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 117 | CHANGE_SECTION       |  -   | 535 |  -  | - | - | - | - | -|- |- |
 | 118  | CHANGE_SECTION_IF_ABILITY          | -   | 63 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
 | 118 | CHANGE_SECTION       |  -   | 303 |  -  | - | - | - | - | -|- |- |
@@ -337,7 +337,7 @@
 | 138  | CHANGE_SECTION_IF_RANDOM     |  -  | 106 | -  | - |   -  | - |- | 7+||- |
 | 139  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
 | 140 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |   | - |- |-3 (for this fight)|- |
-| 140  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY & ANIMAL_KNOWLEDGE| -||- |
+| 140  | FIGHT     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY & ANIMAL_KNOWLEDGE| -||- |
 | 140 | CHANGE_SECTION       |  -   | 493  |  -  | - | - | - | - | -|- |- |
 | 141 | CHANGE_SECTION       |  -   | 187  |  -  | - | - | - | - | -|- |- |
 | 141 | CHANGE_SECTION       |  -   | 229  |  -  | - | - | - | - | -|- |- |
@@ -351,7 +351,7 @@
 | 146 | CHANGE_SECTION         | -   | 36 | -  |              |    - |  - |  - |- |- |- |
 | 146 | CHANGE_SECTION         | -   | 141 | -  |              |    - |  - |  - |- |- |- |
 | 146 | CHANGE_SECTION         | -   | 458 | -  |              |    - |  - |  - |- |- |- |
-| 147  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 147  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 147 | CHANGE_SECTION         | -   | 520| -  |              |    - |  - |  - |- |- |- |
 | 148 | CHANGE_SECTION         | -   | 399| -  |              |    - |  - |  - |- |- |- |
 | 148 | CHANGE_SECTION         | -   | 519| -  |              |    - |  - |  - |- |- |- |
@@ -370,8 +370,8 @@
 | 155 | CHANGE_SECTION         | -   | 81| -  |              |    - |  - |  - |- |- |- |
 | 155 | CHANGE_SECTION         | -   | 472| -  |              |    - |  - |  - |- |- |- |
 | 156 | CHANGE_SECTION         | -   | 291| -  |              |    - |  - |  - |- |- |- |
-| 157  | BATTLE     | x   |  | -  |  |     |  | | -||- |
-| 157  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 157  | FIGHT     | x   |  | -  |  |     |  | | -||- |
+| 157  | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 157 | CHANGE_SECTION         | -   | 46| -  |              |    - |  - |  - |- |- |- |
 | 157 | CHANGE_SECTION         | -   | 373| -  |              |    - |  - |  - |- |- |- |
 | 158 | CHANGE_SECTION         | -   | 542| -  |              |    - |  - |  - |- |- |- |
@@ -384,7 +384,7 @@
 | 161 | CHANGE_SECTION         | -   | 118| -  |              |     |  - |  - |- |- |- |
 | 162 | CHANGE_SECTION         | -   | 496| -  |              |     |  - |  - |- |- |- |
 | 163 | CHANGE_SECTION         | -   | 512| -  |              |     |  - |  - |- |- |- |
-| 164  | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
+| 164  | FIGHT     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
 | 164 | CHANGE_SECTION         | -   | 196| -  |              |     |  - |  - |- |- |- |
 | 165 | CHANGE_SECTION         | -   | 335| -  |              |     |  - |  - |- |- |- |
 | 166 | CHANGE_SECTION         | -   | 447| -  |              |     |  - |  - |- |- |- |
@@ -423,23 +423,23 @@
 | 180 | CHANGE_SECTION         | -   | 6| -  |              |     |  - |  - |- |- |- |
 | 181 | CHANGE_SECTION         | -   | 39| -  |              |     |  - |  - |- |- |- |
 | 181 | CHANGE_SECTION         | -   | 296| -  |              |     |  - |  - |- |- |- |
-| 182 | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 182 | FIGHT     | x   |  | -  |  |     |  | | -||- |
 | 182 | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 258 | -  |  |     |  -| | -|- |- |
-| 183 | CHANGE_SECTION         | 363 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 183 | CHANGE_SECTION         | 78  |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 183 | CHANGE_SECTION         | 461 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 184 | CHANGE_SECTION_IF_SKILL| 388 |     | -  |              |    - |  - |  --: | | --: | --: | --: |
-| 184 | CHANGE_SECTION         | 466 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 183 | CHANGE_SECTION         |     | 363    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 183 | CHANGE_SECTION         |     | 78    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 183 | CHANGE_SECTION         |     | 461    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 184 | CHANGE_SECTION_IF_SKILL|     | 388    | -  |              |    - |  - |  HEALING | | --: | --: | --: |
+| 184 | CHANGE_SECTION         |     | 466    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 185 | CHANGE_SECTION         |     | 492    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 186 | CHANGE_SECTION_IF_ITEM |     | 416    | -  | KAI-BATTLECRYSTAL |    - |  - |  --: | --:| --: | --: | --: |
+| 186 | CHANGE_SECTION         |     | 471    | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 186 | CHANGE_SECTION_IF_ITEM |     | 312    | -  | KAI-SLEEP-CRYSTAL |    - |  - |  --: | --:| --: | --: | --: |
+| 187 | FIGHT                  | x   |     | -  |              |    - |  - |  --: | imun gegen den Gedankenstrahl| --: | --: | --: |
+| 187 | CHANGE_SECTION_IF_WIN  |     | 403 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 |     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 |     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-
-
-
-
-
-
-
-
+|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 223 | ROLL_RANDOM            | -   | -   | -  | -            |    - |  - |  --: | --:| --: | --: |  Ermittle eine Zufallszahl. Wenn du die Kai-Disziplin Jagd beherrschst, darfst du 2 Punkte zur ermittelten Zahl addieren|
 | 223 | CHANGE_SECTION_IF_RANDOM | -   | 95 | -  |              |    - |  - |  --: | <3 | --: | --: | --: |
 | 223 | CHANGE_SECTION_IF_RANDOM | -   | 522 | -  |              |    - |  - |  --: | >=4 | --: | --: | --: |
