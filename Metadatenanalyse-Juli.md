@@ -97,7 +97,109 @@
 | 36  | CHANGE_SECTION         | -   | 458 | -  |            - |    - |  - |  - |- |- |- |
 | 37  | CHANGE_SECTION         | -   | 376 | -  |            - |    - |  - |  - |- |- |- |
 | 37  | CHANGE_SECTION         | -   | 73  | -  |            - |    - |  - |  - |- |- |- || 35  | FIGHT                  | x   | 535 | -  |            - |    - |  - |  --: | --:| --: | --: | --: |
-|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 38  | TAKE_ITEM              | -   | -   | -  | HEALPOTION     |   |  4 |  - |- |- |- |
+| 38  | CHANGE_SECTION         | -   | 422  | -  |            - |    - |  - |  - |- |- |- |
+| 38  | CHANGE_SECTION         | -   | 330  | -  |            - |    - |  - |  - |- |- |- |
+| 39  | CHANGE_SECTION         | -   | 181  | -  |            - |    - |  - |  - |- |- |- |
+| 39  | CHANGE_SECTION         | -   | 207  | -  |            - |    - |  - |  - |- |- |- |
+| 40  | CHANGE_SECTION         | -   | 498  | -  |            - |    - |  - |  - |- |- |- |
+| 41  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 41 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |  !MINDLOCK |- |-2 |- |
+| 41  | CHANGE_SECTION       | -   | 410 | -  |  |     |  -| | -|- |- |
+| 42  | CHANGE_SECTION       | -   | 285 | -  |  |     |  -| | -|- |- |
+| 42  | CHANGE_SECTION       | -   | 396 | -  |  |     |  -| | -|- |- |
+| 43  | CHANGE_SECTION       | -   | 400 | -  |  |     |  -| | -|- |- |
+| 44  | CHANGE_SECTION       | -   | 530 | -  |  |     |  -| | -|- |- |
+| 44  | CHANGE_SECTION       | -   | 255 | -  |  |     |  -| | -|- |- |
+| 45  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 45 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |   |- |2 |- |
+| 45  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 182 | -  |  |     |  -| | <=4|- |- |
+| 45  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 546 | -  |  |     |  -| | >=5|- |- |
+| 46 | TAKE_ITEM              | -   | -   | -  | GOLD     |   3 |  - |  - |- |- |- |
+| 46  | CHANGE_SECTION       | -   | 373 | -  |  |     |  -| | -|- |- |
+| 47 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  3 |   |- | |- |
+| 47  | CHANGE_SECTION       | -   | 179 | -  |  |     |  -| | -|- |- |
+| 48  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 48 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |   |  !MINDLOCK |- |-2 |- |
+| 48  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 508 | -  |  |     |  -| | -|- |- |
+| 49  | CHANGE_SECTION       | -   | 307 | -  |  |     |  -| | -|- |- |
+| 50 | TAKE_ITEM              | -   | -   | -  | GEARWHEEL     |    |  - |  - |- |- |- |
+| 50 | TAKE_ITEM              | -   | -   | -  | FIRESTONE     |    |  - |  - |- |- |- |
+| 50 | TAKE_ITEM              | -   | -   | -  | IRONSPIKE     |    |  - |  - |- |- |- |
+| 50  | ROLL_RANDOM     |    |  | -  |  |     |  | | -|| Ermittle eine Zufallszahl.|
+| 50  | CHANGE_SECTION_IF_RANDOM     |    | 91 | -  |  |     |  | | 0-4||- |
+| 50  | CHANGE_SECTION_IF_RANDOM     |    | 435 | -  |  |     |  | | 5-9||- |
+| 51  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Die  alte  Wachturmleiter ist  morsch, und  einige ihrer  Sprossenbrechen, als du sie emporkletterst. Ermittle eine Zufallszahl.|
+| 51  | CHANGE_SECTION_IF_RANDOM     |    | 197 | -  |  |    | -2 | | <=4| |- |
+| 51  | CHANGE_SECTION_IF_RANDOM     |    | 500 | -  |  |     |  | | >=5||- |
+| 52 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -3 | - |- |-|- |
+| 52  | CHANGE_SECTION       |  -   | 382 |  -  | - | - | - | - | -|- |- |
+| 53 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  1 | - |- |-|- |
+| 53  | CHANGE_SECTION       |  -   | 178 |  -  | - | - | - | - | -|- |- |
+| 53  | CHANGE_SECTION       |  -   | 542 |  -  | - | - | - | - | -|- |- |
+| 54  | CHANGE_SECTION       |  -   | 341 |  -  | - | - | - | - | -|- |- |
+| 55  | CHANGE_SECTION       |  -   | 547 |  -  | - | - | - | - | -|- |- |
+| 56  | CHANGE_SECTION_IF_ABILITY          | -   | 543 | -  |  |     |  -|  GHOST| -|- |- |
+| 56  | CHANGE_SECTION_IF_ABILITY          | -   | 366 | -  |  |     |  -|  ANIMAL_KNOWLEDGE| -|- |- |
+| 56  | CHANGE_SECTION_IF_ABILITY          | -   | 238 | -  |  |     |  -|  THOUGHT_RAY| -|- |- |
+| 56  | CHANGE_SECTION       |  -   | 339 |  -  | - | - | - | - | -|- |- |
+| 57  | CHANGE_SECTION       |  -   | 252 |  -  | - | - | - | - | -|- |- |
+| 57  | CHANGE_SECTION       |  -   | 162 |  -  | - | - | - | - | -|- |- |
+| 58 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 58  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Es gelingt dir zwar, deine Waffe festzuhalten, doch bevor du wiederauf den Beinen bist, ist der Giak heran und hebt seinen Speer, um dirden Todesstoß zu versetzen. Ermittle eine Zufallszahl.|
+| 58  | CHANGE_SECTION_IF_RANDOM     |  -  | 279 | -  | - |  -  | - |- | 0-4| |- |
+| 58  | CHANGE_SECTION_IF_RANDOM     |  -  | 117 | -  | - |   -  | - |- | 5-9||- |
+| 59  | CHANGE_SECTION       |  -   | 122 |  -  | - | - | - | - | -|- |- |
+| 59  | CHANGE_SECTION       |  -   | 357 |  -  | - | - | - | - | -|- |- |
+| 59  | CHANGE_SECTION       |  -   | 221 |  -  | - | - | - | - | -|- |- |
+| 59  | CHANGE_SECTION       |  -   | 207 |  -  | - | - | - | - | -|- |- |
+| 60  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 60  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 286 | -  |  |     |  -| | -|- |- |
+| 60  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 148 | -  |  |     |  -| | 3|- |- |
+| 61  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ohne Vorwarnung endet der alte Pfad unvermittelt an einem steilen,stark bewachsenen Abhang. Der Untergrund ist hier sehr rutschigund lose. Du bist gerade dabei, dir einen Weg am Rande des Hangszu  suchen, als  du  plötzlich  ausrutschst und  kopfüber den  Hanghinabstürzt. Ermittle eine Zufallszahl|
+| 61  | CHANGE_SECTION_IF_RANDOM     |  -  | 423 | -  | - |  -  | - |- | 0-4| |- |
+| 61  | CHANGE_SECTION_IF_RANDOM     |  -  | 527 | -  | - |   -  | - |- | 5-9||- |
+| 62 | TAKE_ITEM              | -   | -   | -  |SWORD    |    |  - |  - |- |- |- |
+| 62 | TAKE_ITEM              | -   | -   | -  |BROADSWORD    |    |  - |  - |- |- |- |
+| 62 | TAKE_ITEM              | -   | -   | -  |DAGGER    |    |  - |  - |- |- |- |
+| 62 | TAKE_ITEM              | -   | -   | -  |SPEER    |    |  - |  - | |- |- |
+| 62 | TAKE_ITEM              | -   | -   | -  |SPEER    |    |  - |  - | |- |- |
+| 62 | TAKE_ITEM              | -   | -   | -  |POTION    |    |  4 |  - | |- |- |
+| 62  | CHANGE_SECTION       |  -   | 242 |  -  | - | - | - | - | -|- |- |
+| 63  | CHANGE_SECTION       |  -   | 263 |  -  | - | - | - | - | -|- |- |
+| 64 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 64  | CHANGE_SECTION       |  -   | 453 |  -  | - | - | - | - | -|- |- |
+| 65  | CHANGE_SECTION_IF_ABILITY          | -   | 452 | -  |  |     |  -|  SIXTH_SENSE| -|- |- |
+| 65  | CHANGE_SECTION       |  -   | 370 |  -  | - | -2| - | - | -|- |- |
+| 65  | CHANGE_SECTION       |  -   | 127 |  -  | - | | - | - | -|- |- |
+| 66 | TAKE_ITEM              | -   | -   | -  | DAGGER     |    |  - |  - |- |+1|- |
+| 66 | TAKE_ITEM              | -   | -   | -  | SWORD     |    |  - |  - |- |+1|- |
+| 66 | TAKE_ITEM              | -   | -   | -  | MACE    |    |  - |  - |- |+1|- |
+| 66 | TAKE_ITEM              | -   | -   | -  | BATTLESTAFF    |    |  - |  - |- |+1|- |
+| 66 | TAKE_ITEM              | -   | -   | -  |POTION    |    |  4 |  - | |- |- |
+| 66 | TAKE_ITEM              | -   | -   | -  |KAI_BATTLECRYSTAL    |    |   |  - | |- |- |
+| 66 | TAKE_ITEM              | -   | -   | -  |KAI_SLEEPCRYSTAL    |    |   |  - | |- |- |
+| 66 | TAKE_ITEM              | -   | -   | -  |KAI_KEY    |    |   |  - | |- |- |
+| 66  | CHANGE_SECTION       |  -   | 518 |  -  | - | - | - | - | -|- |- |
+| 67  | CHANGE_SECTION       |  -   | 191 |  -  | - | - | - | - | -|- |- |
+| 67  | CHANGE_SECTION       |  -   | 499 |  -  | - | - | - | - | -|- |- |
+| 68  | CHANGE_SECTION       |  -   | 367 |  -  | - | - | - | - | -|- |- |
+| 69 | CHANGE_SECTION_IF_ITEM | -   | 40 | -  | FIREBOTTLE    |    - |  - |  - |- |- |- |
+| 69  | CHANGE_SECTION       |  -   | 498 |  -  | - | - | - | - | -|- |- |
+| 70  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine Zufallszahl. Wenn du über die Kai-Disziplin SechsterSinn verfügst, kannst du 5 Punkte von deinem Ergebnis abziehen.Wenn dein Gesamtergebnis 4 oder weniger beträgt|
+| 70  | CHANGE_SECTION_IF_RANDOM     |  -  | 529 | -  | - |  -  | - |- | <=4| |- |
+| 70  | CHANGE_SECTION_IF_RANDOM     |  -  | 85 | -  | - |   -  | - |- | >=5||- |
+| 71  | CHANGE_SECTION       |  -   | 183 |  -  | - | - | - | - | -|- |- |
+| 71  | CHANGE_SECTION       |  -   | 367 |  -  | - | - | - | - | -|- |- |
+| 72  | CHANGE_SECTION       |  -   | 47 |  -  | - | - | - | - | -|- |- |
+| 72  | CHANGE_SECTION       |  -   | 331 |  -  | - | - | - | - | -|- |- |
+| 73  | CHANGE_SECTION_IF_ABILITY          | -   | 337 | -  |  |     |  -|  ANIMAL_KNOWLEDGE| -|- |- |
+| 73  | CHANGE_SECTION       |  -   | 376 |  -  | - | - | - | - | -|- |- |
+| 74 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 74  | CHANGE_SECTION       |  -   | 333 |  -  | - | - | - | - | -|- |- |
+| 74  | CHANGE_SECTION       |  -   | 374 |  -  | - | - | - | - | -|- |- |
+| 75  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 76  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
 | 77  | CHANGE_SECTION         | -   | 414 | -  |            - |    - |  - |  --: | --:| --: | --: | --: |
 | 77  | CHANGE_SECTION         | -   | 145 | -  |            - |    - |  - |  --: | --:| --: | --: | --: |
 | 95  | DEATH                  | -   | 368 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
