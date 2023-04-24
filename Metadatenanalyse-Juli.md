@@ -1,7 +1,7 @@
 # Caption 1
 
-| Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance | abilty | value | strength | enemystrength| 
-remarks ||-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: | --: | --:| --: | --: | --: |
+| Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance | abilty | value | strength | enemystrength|
+|-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: | --: | --:| --: | --: | --: |
 | 1   | CHANGE_SECTION         |     | 392 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 1   | CHANGE_SECTION         |     | 497 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 2   | CHANGE_SECTION         |     | 434 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
