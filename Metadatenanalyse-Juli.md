@@ -423,17 +423,23 @@
 | 180 | CHANGE_SECTION         | -   | 6| -  |              |     |  - |  - |- |- |- |
 | 181 | CHANGE_SECTION         | -   | 39| -  |              |     |  - |  - |- |- |- |
 | 181 | CHANGE_SECTION         | -   | 296| -  |              |     |  - |  - |- |- |- |
-| 182  | BATTLE     | x   |  | -  |  |     |  | | -||- |
-| 182  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 258 | -  |  |     |  -| | -|- |- |
-| 95  | DEATH                  | -   | 368 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 112 | CHANGE_SECTION         | -   | 536 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 112 | CHANGE_SECTION         | -   | 420 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 131 | TAKE_ITEM              | -   | -   | -  | LAUMSPUR-POTION |    - |  - |  --: | --:| --: | --: | --: |
-| 131 | TAKE_ITEM              | -   | -   | -  | CENERI-DRUID_ROBE |    - |  - |  --: | --:| --: |--: | --: |
-| 145 | CHANGE_SECTION_IF_ITEM | -   | 364 | -  | GUILDPASS    |    - |  - |  --: | --:| --: | --: | --: |
-| 145 | CHANGE_SECTION         | -   | 356 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
-| 171 | CHANGE_SECTION_AND_TAKE_ITEM  | -   | 465 | -  | Vordakjuwel  |    - |  - |  --: | --:| --: | --: | --: |
-| 171 | CHANGE_SECTION         | -   | 3   | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 182 | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 182 | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 258 | -  |  |     |  -| | -|- |- |
+| 183 | CHANGE_SECTION         | 363 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 183 | CHANGE_SECTION         | 78  |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 183 | CHANGE_SECTION         | 461 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 184 | CHANGE_SECTION_IF_SKILL| 388 |     | -  |              |    - |  - |  --: | | --: | --: | --: |
+| 184 | CHANGE_SECTION         | 466 |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+|     |                        |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+
+
+
+
+
+
+
+
 | 223 | ROLL_RANDOM            | -   | -   | -  | -            |    - |  - |  --: | --:| --: | --: |  Ermittle eine Zufallszahl. Wenn du die Kai-Disziplin Jagd beherrschst, darfst du 2 Punkte zur ermittelten Zahl addieren|
 | 223 | CHANGE_SECTION_IF_RANDOM | -   | 95 | -  |              |    - |  - |  --: | <3 | --: | --: | --: |
 | 223 | CHANGE_SECTION_IF_RANDOM | -   | 522 | -  |              |    - |  - |  --: | >=4 | --: | --: | --: |
