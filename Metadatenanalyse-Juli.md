@@ -16,6 +16,87 @@
 | 7   | CHANGE_SECTION         |     | 155 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 8   | CHANGE_SECTION         |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 8   | CHANGE_SECTION         |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 9  | ROLL_RANDOM          | -   |    | -  |   - |    - |  - |  -|- |- |Ermittle eine Zufallszahl. Wenn du gegenwärtig noch mindestens 10AUSDAUERPUNKTE besitzt, darfst du 1 zur ermittelten Zahl addieren.Beträgt deine AUSDAUER dagegen nur noch 5 oder weniger, musst dueinen Punkt von deinem Ergebnis abziehen. |
+| 9  | CHANGE_SECTION_IF_RANDOM          | -   | 151   | -  |   - |    - |  -|  -| <= 3|- |- |
+| 9  | CHANGE_SECTION_IF_RANDOM          | -   | 34   | -  |   - |    - |  -|  -| >= 4|- |- |
+| 10  | CHANGE_SECTION          | -   | 99  | -  |   - |    - |  -|  -| -|- |- |
+| 11  | CHANGE_SECTION_IF_ITEM          | -   | 353 | -  |   VORDAKJUWEL |    - |  -|  -| -|- |- |
+| 11  | CHANGE_SECTION          | -   | 446 | -  |    |    - |  -|  -| -|- |- |
+| 12  | CHANGE_SECTION          | -   | 161 | -  |    |    - |  -|  -| -|- |- |
+| 12  | CHANGE_SECTION          | -   | 118 | -  |    |    - |  -|  -| -|- |- |
+| 13  | CHANGE_SECTION          | -   | 523 | -  |    |    - |  -|  -| -|- |- |
+| 13  | CHANGE_SECTION          | -   | 138 | -  |    |    - |  -|  -| -|- |- |
+| 14  | CHANGE_SECTION          | -   | 398 | -  |    |    -12 |  -|  -| -|- |- |
+| 14  | CHANGE_SECTION          | -   | 372 | -  |    |     |  -|  -| -|- |- |
+| 15  | CHANGE_SECTION_IF_ITEM          | -   | 166 | -  |  AXE  |     |  -|  -| -|- |- |
+| 15  | CHANGE_SECTION          | -   | 477 | -  |  |     |  -|  -| -|- |- |
+| 16  | CHANGE_SECTION          | -   | 470 | -  |  |     |  -|  -| -|- |- |
+| 16  | CHANGE_SECTION          | -   | 317 | -  |  |     |  -|  -| -|- |- |
+| 17  | CHANGE_SECTION          | -   | 60 | -  |  |     |  -|  -| -|- |- |
+| 17  | CHANGE_SECTION          | -   | 148 | -  |  |     |  -|  -| -|- |- |
+| 18  | MODIFY_ATTRIBUTE          | -   |  | -  |  |     |  -3|  | -|- |- |
+| 18  | CHANGE_SECTION_IF_ABILITY          | -   | 514 | -  |  |     |  -|  MIND_LOCK| -|- |- |
+| 18  | CHANGE_SECTION         | -   | 226 | -  |  |     |  -| | -|- |- |
+| 19  | TAKE_ITEM         | -   |  | -  |  SWORD|     |  -| | -|- |- |
+| 19  | CHANGE_SECTION         | -   | 307 | -  |  |     |  -| | -|- |- |
+| 19  | CHANGE_SECTION         | -   | 269 | -  |  |     |  -| | -|- |- |
+| 19  | CHANGE_SECTION         | -   | 49 | -  |  |     |  -| | -|- |- |
+| 20  | CHANGE_SECTION         | -   | 281 | -  |  |     |  -| | -|- |- |
+| 21  | MODIFY_ATTRIBUTE       | x   |  | -  |  |     |  | | -|-1|- |
+| 21  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 21  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Nachdem du die Kreatur erschlagen hast, steigst du rasch die andereSeite des Hügels hinab, um den Giak auszuweichen. Ermittle eineZufallszahl. |
+| 21  | CHANGE_SECTION_IF_RANDOM     |    | 75 | -  |  |     |  | | 0||- |
+| 21  | CHANGE_SECTION_IF_RANDOM     |    | 418 | -  |  |     |  | | 1-2||- |
+| 21  | CHANGE_SECTION_IF_RANDOM     |    |486 | -  |  |     |  | | 3-9||- |
+| 22  | ROLL_RANDOM     |    |  | -  |  |     |  |HUNT = +1, CAMO = +1 | -||Ermittle Zufallszahl. Wenn du die Kai-Disziplin Jagd beherrschst,darfst du  1  zu  dieser Zahl  addieren. Verfügst du  über  die  Kai-Disziplin Tarnung,  kannst du  ebenfalls 1  zu  deinem Ergebnisdazuzählen.|
+| 22  | CHANGE_SECTION_IF_RANDOM     |    | 479 | -  |  |     |  | | < 1||- |
+| 22  | CHANGE_SECTION_IF_RANDOM     |    | 311 | -  |  |     |  | | > 2||- |
+| 23  | CHANGE_SECTION_IF_ABILITY          | -   | 160 | -  |  |     |  -|  CAMO| -|- |- |
+| 23  | CHANGE_SECTION         | -   | 360 | -  |  |     |  -| | -|- |- |
+| 23  | CHANGE_SECTION         | -   | 41 | -  |  |     |  -| | -|- |- |
+| 24  | CHANGE_SECTION_IF_ABILITY          | -   | 98 | -  |  |     |  -|  SEARCH_OF_CLUES| -|- |- |
+| 24  | CHANGE_SECTION         | -   | 413 | -  |  |     |  -| | -|- |- |
+| 24  | CHANGE_SECTION         | -   | 167 | -  |  |     |  -| | -|- |- |
+| 25  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 25  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 25  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 25  | CHANGE_SECTION_IF_BATTLE_WIN         | -   | 88 | -  |  |     |  -| | -|- |- |
+| 25  | CHANGE_SECTION         | -   | 29 | -  |  |     |  -| | -|- |- |
+| 26  | TAKE_ITEM              | x  | -   | -  | BACKPACK   - |    - |  - |  - |- |- |- |
+| 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |  - |- |- |- |
+| 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |  - |- |- |- |
+| 26  | CHANGE_SECTION         | -   | 415 | -  |            - |    - |  - |  - |- |- |- |
+| 27  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |  - |- |- |- |
+| 27  | TAKE_ITEM              | -   | -   | -  | WARHAMMER       |    - |  - |  - |- |- |- |
+| 27  | TAKE_ITEM              | -   | -   | -  | SWORD       |    - |  - |  - |- |- |- |
+| 27  | TAKE_ITEM              | -   | -   | -  | SPEER       |    - |  - |  - |- |- |- |
+| 27  | TAKE_ITEM              | -   | -   | -  | BATTLESTAFF       |    - |  - |  - |- |- |- |
+| 27  | CHANGE_SECTION         | -   | 93 | -  |            - |    - |  - |  - |- |- |- |
+| 28  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Du hast etwa zwei Meilen durch das Baumdickicht zurückgelegt, alsder Boden vor dir zunehmend sumpfiger wird. Jetzt musst du eineZufallszahl ermitteln. |
+| 28  | CHANGE_SECTION_IF_RANDOM     |    | 277 | -  |  |     |  | | >= 5||- |
+| 28  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ist deine Zufallszahl eine 0–4, dann versinkt dein Pferd unvermitteltbis  zum  Bauch im  zähen Schlamm. Ermittle jetzt  eine  weitereZufallszahl. |
+| 28  | CHANGE_SECTION_IF_RANDOM     |    | 480 | -  |  |     |  | | <= 7||- |
+| 28  | CHANGE_SECTION_IF_RANDOM     |    | 480 | -  |  |     |  | | 8-9, NEXT NUMBER SHOULD BE 9||- |
+| 28  | CHANGE_SECTION_IF_RANDOM     |    | DEAD | -  |  |     |  | | <9||- |
+| 29  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Du  stößt  den  Soldaten zur  Seite  und  rennst über  die  wackeligeBrücke. Kaum hast du die Hälfte der Strecke geschafft, als dir dasunheilvolle Geräusch einer  soeben gespannten Armbrust einenSchauer über den Rücken jagt. Ermittle eine Zufallszahl. |
+| 29  | CHANGE_SECTION_IF_RANDOM     |    | 264 | -  |  |     |  | | 0-4||- |
+| 29  | CHANGE_SECTION_IF_RANDOM     |    | 204 | -  |  |     |  | | 5-9||- |
+| 30 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  -1 |  - |- |- |- |
+| 30  | CHANGE_SECTION         | -   | 87 | -  |            - |    - |  - |  - |- |- |- |
+| 31  | CHANGE_SECTION_IF_ABILITY          | -   | 212 | -  |  |     |  -|  GHOST| -|- |- |
+| 31 | CHANGE_SECTION_IF_ITEM | -   | 505 | -  | GOLDENKEY    |    - |  - |  - |- |- |- |
+| 31  | CHANGE_SECTION         | -   | 524 | -  |            - |    - |  - |  - |- |- |- |
+| 32  | CHANGE_SECTION_IF_ABILITY          | -   | 135 | -  |  |     |  -|  CAMO| -|- |- |
+| 32  | CHANGE_SECTION         | -   | 531 | -  |            - |    - |  - |  - |- |- |- |
+| 33  | CHANGE_SECTION         | -   | 350 | -  |            - |    - |  - |  - |- |- |- |
+| 33  | CHANGE_SECTION         | -   | 268 | -  |            - |    - |  - |  - |- |- |- |
+| 34  | CHANGE_SECTION         | -   | 195 | -  |            - |    - |  - |  - |- |- |- |
+| 35  | FIGHT                  | x   | 535 | -  |            - |    - |  - |  - |- |- |- |
+| 36  | CHANGE_SECTION         | -   | 375 | -  |            - |    - |  - |  - |- |- |- |
+| 36  | CHANGE_SECTION         | -   | 141 | -  |            - |    - |  - |  - |- |- |- |
+| 36  | CHANGE_SECTION         | -   | 458 | -  |            - |    - |  - |  - |- |- |- |
+| 37  | CHANGE_SECTION         | -   | 376 | -  |            - |    - |  - |  - |- |- |- |
+| 37  | CHANGE_SECTION         | -   | 73  | -  |            - |    - |  - |  - |- |- |- |
 | 26  | TAKE_ITEM              | -   | -   | -  | BACKPACK   - |    - |  - |  --: | --:| --: | --: | --: |
 | 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |  --: | --:| --: | --: | --: |
 | 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |  --: | --:| --: | --: | --: |
