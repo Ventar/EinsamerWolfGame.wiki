@@ -2,8 +2,20 @@
 
 | Abschnitt   |      Actions      | mandatory | targetSection | food | item| gold | endurance | abilty | value | strength | enemystrengh | remarks |
 |-------------|:------------------| --: | --: | --:|   --:  |  --: |  -: | --: | --:| --: | --: | --: |
+| 1   | CHANGE_SECTION         |     | 392 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 1   | CHANGE_SECTION         |     | 497 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 2   | CHANGE_SECTION         |     | 434 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 3   | CHANGE_SECTION_IF_SKILL| -   | 249 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 3   | CHANGE_SECTION         | -   | 368 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 4   | CHANGE_SECTION         |     | 289 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 4   | CHANGE_SECTION         |     | 203 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 5   | CHANGE_SECTION         |     | 186 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 6   | CHANGE_SECTION_IF_SKILL|     | 326 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 6   | CHANGE_SECTION         |     | 107 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 6   | CHANGE_SECTION         |     | 253 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 7   | CHANGE_SECTION         |     | 155 | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 8   | CHANGE_SECTION         |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
+| 8   | CHANGE_SECTION         |     |     | -  |              |    - |  - |  --: | --:| --: | --: | --: |
 | 26  | TAKE_ITEM              | -   | -   | -  | BACKPACK   - |    - |  - |  --: | --:| --: | --: | --: |
 | 26  | MODIFY_ATTRIBUTE       | -   | -   | 2  |            - |    - |  - |  --: | --:| --: | --: | --: |
 | 26  | TAKE_ITEM              | -   | -   | -  | DAGGER       |    - |  - |  --: | --:| --: | --: | --: |
