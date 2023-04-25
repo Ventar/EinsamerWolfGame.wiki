@@ -414,7 +414,7 @@
 | 175 | TAKE_ITEM              | -   | -   | -  | DAGGER    |  |  - |  - |- ||- |
 | 175 | CHANGE_SECTION         | -   | 74| -  |              |     |  - |  - |- |- |- |
 | 176 | CHANGE_SECTION         | -   | 201| -  |              |     |  - |  - |- |- |- |
-| 177  | DEAD      |  -   |  |  -  | - | - | - | - | -|- |- |
+| 177  | DEAD      |  x  |  |  -  | - | - | - | - | -|- |- |
 | 178  | CHANGE_SECTION_IF_ABILITY          | -   | 454 | -  |  |     |  -|  HUNT| -|- |- |
 | 178 | CHANGE_SECTION         | -   | 521| -  |              |     |  - |  - |- |- |- |
 | 179 | CHANGE_SECTION         | -   | 4| -  |              |     |  - |  - |- |- |- |
@@ -425,16 +425,117 @@
 | 181 | CHANGE_SECTION         | -   | 296| -  |              |     |  - |  - |- |- |- |
 | 182  | BATTLE     | x   |  | -  |  |     |  | | -||- |
 | 182  | CHANGE_SECTION_IF_BATTLE_WIN       | -   | 258 | -  |  |     |  -| | -|- |- |
-
-
-
-
-
-
-
-
-
-
+| 183 | CHANGE_SECTION         | -   | 363| -  |              |     |  - |  - |- |- |- |
+| 183 | CHANGE_SECTION         | -   | 78| -  |              |     |  - |  - |- |- |- |
+| 183 | CHANGE_SECTION         | -   | 461| -  |              |     |  - |  - |- |- |- |
+| 184 | CHANGE_SECTION_IF_ABILITY          | -   | 388 | -  |  |     |  -|  HEAL| -|- |- |
+| 184 | CHANGE_SECTION         | -   | 466| -  |              |     |  - |  - |- |- |- |
+| 185 | CHANGE_SECTION         | -   | 492| -  |              |     |  - |  - |- |- |- |
+| 186 | CHANGE_SECTION_IF_ITEM | -   | 416 | -  | BATTLE_CRYSTAL    |    - |  - |  - |- |- |- |
+| 186 | CHANGE_SECTION_IF_ITEM | -   | 312 | -  | SLEEP_CRYSTAL    |    - |  - |  - |- |- |- |
+| 186 | CHANGE_SECTION         | -   | 471| -  |              |     |  - |  - |- |- |- |
+| 187 | BATTLE     | x   |  | -  |  |     |  | resistant against THOUGHT_RAY| -||- |
+| 187 | CHANGE_SECTION         | -   | 403| -  |              |     |  - |  - |- |- |- |
+| 188 | CHANGE_SECTION         | -   | 56| -  |              |     |  - |  - |- |- |- |
+| 188 | CHANGE_SECTION         | -   | 468| -  |              |     |  - |  - |- |- |- |
+| 189 | CHANGE_SECTION         | -   | 334| -  |              |     |  - |  - |- |- |- |
+| 189 | CHANGE_SECTION         | -   | 6| -  |              |     |  - |  - |- |- |- |
+| 190  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 190  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 509 | -  |  |     |  -| | <=3|- |- |
+| 190  | CHANGE_SECTION_IF_BATTLE_GOES_ROUNDS       | -   | 287 | -  |  |     |  -| | >=4|- |- |
+| 191 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  - | - |- |1|- |
+| 191  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 191  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 191 | CHANGE_SECTION         | -   | 481| -  |              |     |  - |  - |- |- |- |
+| 192 | TAKE_ITEM              | -   | -   | -  | GOLD     |  10  |  - |  - |- ||- |
+| 192 | TAKE_ITEM              | -   | -   | -  | AXE     |  |  - |  - |- ||- |
+| 192 | CHANGE_SECTION         | -   | 15 | -  |              |     |  - |  - |- |- |- |
+| 193 | TAKE_ITEM              | -   | -   | -  | GREEN_EMERALD / 20x TOMB_GUARDIAN_STONES     |  |  - |  - |- ||- |
+| 193 | CHANGE_SECTION         | -   | 31 | -  |              |     |  - |  - |- |- |- |
+| 194  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 194  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 194 | CHANGE_SECTION         | -   | 444 | -  |              |     |  - |  - |- |- |- |
+| 195 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -1 | - |- |-|- |
+| 195 | CHANGE_SECTION         | -   | 316 | -  |              |     |  - |  - |- |- |- |
+| 196 | TAKE_ITEM              | -   | -   | -  | GOLD     |  7  |  - |  - |- ||- |
+| 196 | TAKE_ITEM              | -   | -   | -  | DAGGER     |    |  - |  - |- ||- |
+| 196 | TAKE_ITEM              | -   | -   | -  | SWORD     |    |  - |  - |- ||- |
+| 196 | TAKE_ITEM              | -   | -   | -  | POTION     |    |  4 |  - |- ||- |
+| 196 | CHANGE_SECTION         | -   | 330 | -  |              |     |  - |  - |- |- |- |
+| 196 | CHANGE_SECTION         | -   | 422 | -  |              |     |  - |  - |- |- |- |
+| 197 | CHANGE_SECTION         | -   | 51 | -  |              |     |  - |  - |- |- |- |
+| 197 | CHANGE_SECTION         | -   | 17 | -  |              |     |  - |  - |- |- |- |
+| 197 | CHANGE_SECTION         | -   | 380 | -  |              |     |  - |  - |- |- |- |
+| 197 | CHANGE_SECTION         | -   | 321 | -  |              |     |  - |  - |- |- |- |
+| 198 | CHANGE_SECTION         | -   | 80 | -  |              |     |  - |  - |- |- |- |
+| 199 | CHANGE_SECTION         | -   | 82 | -  |              |     |  - |  - |- |- |- |
+| 199 | CHANGE_SECTION         | -   | 180 | -  |              |     |  - |  - |- |- |- |
+| 199 | CHANGE_SECTION         | -   | 143 | -  |              |     |  - |  - |- |- |- |
+| 200 | CHANGE_SECTION         | -   | 487 | -  |              |     |  - |  - |- |- |- |
+| 201 | CHANGE_SECTION         | -   | 210 | -  |              |     |  - |  - |- |- |- |
+| 202 | CHANGE_SECTION         | -   | 528 | -  |              |     |  - |  - |- |- |- |
+| 203 | ITEM_STOLEN              | -   | -   | -  | ONE BACKPACK ITEM OR A WEAPON     |    |   |  - |- ||- |
+| 203 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -2 | - |- |-|- |
+| 203 | CHANGE_SECTION         | -   | 89 | -  |              |     |  - |  - |- |- |- |
+| 203 | CHANGE_SECTION         | -   | 324 | -  |              |     |  - |  - |- |- |- |
+| 204  | DEAD      |  x   |  |  -  | - | - | - | - | -|- |- |
+| 205 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -3 | - |- |-|- |
+| 205 | CHANGE_SECTION         | -   | 291 | -  |              |     |  - |  - |- |- |- |
+| 206 | CHANGE_SECTION         | -   | 216 | -  |              |     |  - |  - |- |- |- |
+| 207 | TAKE_NAP_OR_ENDURANCE         | -   | - | 1  |              |     |  -3 |  - |- |- |- |
+| 207 | CHANGE_SECTION         | -   | 59 | -  |              |     |  - |  - |- |- |- |
+| 207 | CHANGE_SECTION         | -   | 39 | -  |              |     |  - |  - |- |- |- |
+| 208 | CHANGE_SECTION         | -   | 114 | -  |              |     |  - |  - |- |- |- |
+| 208 | CHANGE_SECTION         | -   | 494 | -  |              |     |  - |  - |- |- |- |
+| 209 | CHANGE_SECTION         | -   | 537 | -  |              |     |  - |  - |- |- |- |
+| 210 | CHANGE_SECTION         | -   | 389 | -  |              |     |  - |  - |- |- |- |
+| 211 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  1 | - |- |-|- |
+| 211 | CHANGE_SECTION         | -   | 118 | -  |              |     |  - |  - |- |- |- |
+| 212 | CHANGE_SECTION_IF_ABILITY          | -   | 123 | -  |  |     |  -|  GHOST| -|- |- |
+| 212 | CHANGE_SECTION         | -   | 524 | -  |              |     |  - |  - |- |- |- |
+| 213 | CHANGE_SECTION         | -   | 70 | -  |              |     |  - |  - |- |- |- |
+| 213 | CHANGE_SECTION         | -   | 346 | -  |              |     |  - |  - |- |- |- |
+| 214 | CHANGE_SECTION         | -   | 256 | -  |              |     |  - |  - |- |- |- |
+| 214 | CHANGE_SECTION         | -   | 115 | -  |              |     |  - |  - |- |- |- |
+| 215 | CHANGE_SECTION         | -   | 298 | -  |              |     |  - |  - |- |- |- |
+| 215 | CHANGE_SECTION         | -   | 189 | -  |              |     |  - |  - |- |- |- |
+| 215 | CHANGE_SECTION         | -   | 510 | -  |              |     |  - |  - |- |- |- |
+| 216 | CHANGE_SECTION         | -   | 530 | -  |              |     |  - |  - |- |- |- |
+| 216 | CHANGE_SECTION         | -   | 255 | -  |              |     |  - |  - |- |- |- |
+| 217  | BATTLE     | x   |  | -  |  |     |  | | -||- |
+| 217 | CHANGE_SECTION         | -   | 511 | -  |              |     |  - |  - |- |- |- |
+| 218 | CHANGE_SECTION         | -   | 148 | -  |              |     |  - |  - |- |- |- |
+| 219 | CHANGE_SECTION         | -   | 449 | -  |              |     |  - |  - |- |- |- |
+| 219 | CHANGE_SECTION         | -   | 369 | -  |              |     |  - |  - |- |- |- |
+| 220 | CHANGE_SECTION         | -   | 66 | -  |              |     |  - |  - |- |- |- |
+| 220 | CHANGE_SECTION         | -   | 518 | -  |              |     |  - |  - |- |- |- |
+| 221 | CHANGE_SECTION         | -   | 42 | -  |              |     |  - |  - |- |- |- |
+| 221 | CHANGE_SECTION         | -   | 241 | -  |              |     |  - |  - |- |- |- |
+| 222 | ITEM_BROKEN              | -   | -   | -  | DAGGER     |    |  - |  - |- ||- |
+| 222 | CHANGE_SECTION         | -   | 381 | -  |              |     |  - |  - |- |- |- |
+| 223  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine  Zufallszahl. Wenn du  die  Kai-Disziplin Jagdbeherrschst, darfst du 2 Punkte zur ermittelten Zahl addieren.|
+| 223  | CHANGE_SECTION_IF_RANDOM     |  -  | 95 | -  | - |  -  | - |- | <=3| |- |
+| 223  | CHANGE_SECTION_IF_RANDOM     |  -  | 522 | -  | - |  -  | - |- | >=4| |- |
+| 224 | CHANGE_SECTION         | -   | 547 | -  |              |     |  - |  - |- |- |- |
+| 225 | CHANGE_SECTION         | -   | 280 | -  |              |     |  - |  - |- |- |- |
+| 225 | CHANGE_SECTION         | -   | 350 | -  |              |     |  - |  - |- |- |- |
+| 226 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -3 | - |- |-|- |
+| 226  | BATTLE     | x   |  | -  |  |     |  | | -||Beachte, dass du deinem Gegner in der ersten Kampfrunde keineAUSDAUERPUNKTE  abziehen darfst, da  du  aufgrund deinerverschwommenen Sicht nicht gut zielen kannst. |
+| 226 | CHANGE_SECTION         | -   | 407 | -  |              |     |  - |  - |- |- |- |
+| 227 | TAKE_ITEM              | -   | -   | -  | POTION     |    |  4 |  - |- ||- |
+| 227  | BATTLE     | x   |  | -  |  |     |  | | -||Dieser Giak-Hauptmann genießt  den  Schutz eines  Nadziranim-Kampfzaubers. Dadurch ist er immun gegen alle Arten psychischer Angriffe. Selbst wenn du  die  Kai-Disziplin Gedankenstrahlbeherrschst, kannst du sie bei diesem Gegner nicht einsetzen. |
+| 227 | CHANGE_SECTION         | -   | 132 | -  |              |     |  - |  - |- |- |- |
+| 228  | ROLL_RANDOM     |    |  | -  |  |     |  | | -||Ermittle eine Zufallszahl.|
+| 228  | CHANGE_SECTION_IF_RANDOM     |  -  | 436 | -  | - |  -  | - |- | 0-4| |- |
+| 228  | CHANGE_SECTION_IF_RANDOM     |  -  | 12 | -  | - |  -  | - |- | 5-9| |- |
+| 229 | TAKE_ITEM              | -   | -   | -  | GOLDENKEY    |    |   |  - |- ||- |
+| 229 | CHANGE_SECTION         | -   | 310 | -  |              |     |  - |  - |- |- |- |
+| 230 | TAKE_ITEM              | -   | -   | -  | SILVERKEY    |    |   |  - |- ||- |
+| 230 | CHANGE_SECTION         | -   | 50 | -  |              |     |  - |  - |- |- |- |
+| 231 | CHANGE_SECTION_IF_ABILITY          | -   | 391 | -  |  |     |  -|  GHOST| -|- |- |
+| 231 | CHANGE_SECTION         | -   | 177 | -  |              |     |  - |  - |- |- |- |
+| 232 | MODIFY_ATTRIBUTE       | x   |   - | -  |    -          |    - |  -3 | - |- |-|- |
+| 232 | CHANGE_SECTION         | -   | 387 | -  |              |     |  - |  - |- |- |- |
 
 
 | 316 | MODIFY_ATTRIBUTE       | x   |   - | -  |              |    - |  8 |  - |- |- |- |
